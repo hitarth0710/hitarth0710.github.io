@@ -18,7 +18,7 @@ function Hero() {
           <a className="button button-primary" href="#projects">
             View Projects
           </a>
-          <a className="button button-secondary" href={`mailto:${contact.email}`}>
+          <a className="button button-secondary" href="#contact">
             Contact Me
           </a>
         </div>

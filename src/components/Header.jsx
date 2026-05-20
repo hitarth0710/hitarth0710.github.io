@@ -13,7 +13,7 @@ function Header() {
           </a>
         ))}
       </nav>
-      <a className="nav-cta" href={`mailto:${contact.email}`}>
+      <a className="nav-cta" href="#contact">
         Say Hello
       </a>
     </header>
